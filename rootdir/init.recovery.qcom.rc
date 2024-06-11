@@ -3,3 +3,7 @@ import init.recovery.twrp.rc
 on fs
     wait /dev/block/platform/soc/${ro.boot.bootdevice}
     symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
+    write /sys/devices/soc/soc:gpio_keys/cam_keycode_on 116
+    write /sys/devices/soc/soc:gpio_keys/cam_keycode_off 116
+    write /sys/devices/soc/soc:gpio_keys/mic_keycode_on 116
+    write /sys/devices/soc/soc:gpio_keys/mic_keycode_off 116
